@@ -6,7 +6,7 @@ Rules for this file:
 
 - One line per task. If it needs a paragraph, it belongs in `ROADMAP.md`.
 - `[A]` = an agent can do this alone.
-- `[H]` = a human must do this. Mirrored in `MRD.txt` with full steps.
+- `[H]` = a human must do this. Tracked in the private audit notes.
 - `[B]` = blocked. Name what it is blocked on.
 - Delete tasks you decide not to do. A stale TODO is worse than a short one.
 

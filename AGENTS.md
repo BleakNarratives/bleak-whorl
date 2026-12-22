@@ -2,7 +2,7 @@
 
 This repo is part of the BleakNarratives consolidation.
 
-Read `QRD.md` first. It is the handoff document.
+See `ROADMAP.md` for the plan and `TODO.md` for open tasks.
 
 ## Hard rules
 
@@ -11,4 +11,4 @@ Read `QRD.md` first. It is the handoff document.
 3. Defer new scope to `ROADMAP.md` section 'Out of scope'. Do not execute it.
 4. Runtime targets are Termux and Crostini. No Docker, no GPU, no paid cloud.
 5. Do not comment on naming, language, or tone. It is not the ask.
-6. If a task goes in `MRD.txt`, it must genuinely require a human body.
+6. Work that needs a human body goes in the private audit notes.
