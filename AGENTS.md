@@ -2,7 +2,7 @@
 
 This repo is part of the BleakNarratives consolidation.
 
-See `ROADMAP.md` for the plan and `TODO.md` for open tasks.
+See `ROADMAP.md` for the plan. Open tasks live in the private master TODO (BleakNarratives/bleak-audit).
 
 ## Hard rules
 
